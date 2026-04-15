@@ -19,7 +19,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Senior Software Developer** based in **Mirpur, Dhaka, Bangladesh** with **6+ years** of professional experience building production-grade, scalable full-stack applications. I specialize in **React/Next.js frontend architecture** and **NestJS backend systems**, with a strong focus on monorepo design, reusable component libraries, and clean, maintainable code.
+I'm a **Senior Software Developer** based in **Mirpur, Dhaka, Bangladesh** with **8+ years** of professional experience building production-grade, scalable full-stack applications. I specialize in **React/Next.js frontend architecture** and **NestJS backend systems**, with a strong focus on monorepo design, reusable component libraries, and clean, maintainable code.
 
 - 🏢 Currently working at **Simec System LTD** (Jan 2023 – Present)
 - 🎓 BSc in **Computer Science & Engineering** from **American International University - Bangladesh** (CGPA: 3.76/4.00)
@@ -90,25 +90,6 @@ I'm a **Senior Software Developer** based in **Mirpur, Dhaka, Bangladesh** with 
 ### 🏢 E Lab Bangladesh Limited — *Assistant Software Engineer* `Apr 2018 – Oct 2020`
 - Contributed to **iPage** — an agriculture platform for farmer land and crop data management
 - Built dashboards with real-time metrics and analytical insights using React, Redux, Node.js, and AWS
-
----
-
-## 🚀 Architecture & Patterns I'm Proud Of
-
-```
-📦 Turborepo Monorepo
- ├── apps/
- │   ├── gateway/         → Next.js app with NextAuth
- │   └── admin/           → Next.js admin panel
- └── packages/
-     └── ui/              → Shared shadcn/ui component library
-
-🔧 Key Patterns
- ├── Generic useList hook  → Pagination + filtering + sorting + debounce
- ├── Zustand store factory → Form + list state, no useEffect sync
- ├── UiFormSelect          → Static/dynamic options, pagination, RHF integration
- └── TanStack Table system → Separated hooks, filters, headers, cells
-```
 
 ---
 
