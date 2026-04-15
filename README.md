@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Nur+A+Alam;Senior+Software+Developer;Full-Stack+Engineer+%7C+6%2B+Years;Building+Scalable+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Nur+A+Alam;Senior+Software+Developer;Full-Stack+Engineer+%7C+8%2B+Years;Building+Scalable+Systems" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -105,11 +105,6 @@ I'm a **Senior Software Developer** based in **Mirpur, Dhaka, Bangladesh** with 
 ---
 
 ## 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=nuralam376&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nuralam376&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=nuralam376&theme=tokyonight&hide_border=true" />
